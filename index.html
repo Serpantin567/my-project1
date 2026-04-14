@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <!-- 1а. Структура документа и 2. Метаинформация -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Бокс - Искусство защиты</title>
+    
+    <!-- Мета-теги для поисковиков (Пункт 2 задания) -->
+    <meta name="description" content="Вся информация о боксе: история, правила, экипировка и весовые категории">
+    <meta name="keywords" content="бокс, спорт, ринг, перчатки, нокаут, единоборства">
+    <meta name="author" content="Захаркин Владислав Эдуардович, 2-41х">
+
+    <!-- 3. Добавление Favicon -->
+    <link rel="Shortcut Icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Подключение Bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- 1б. Элемент header (Шапка сайта) -->
+    <!-- bg-danger делает фон красным, text-white - текст белым -->
+    <header class="bg-danger text-white text-center py-4">
+        <h1>Мир Бокса</h1>
+    </header>
+
+    <!-- 1в и 1г. Элемент nav (Навигационное меню) -->
+    <nav class="navbar navbar-expand navbar-dark bg-dark mb-4">
+        <div class="container">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 1д. Элемент main (Основной контент) -->
+    <!-- class="container" центрирует всё на экране -->
+    <main class="container">
+        <!-- class="row" создает строку для сетки Bootstrap -->
+        <div class="row">
+
+            <!-- 4. Содержимое документа (Статья занимает 8 колонок из 12) -->
+            <article class="col-md-8">
+                <!-- 4а. Заголовок второго уровня -->
+                <h2 class="mb-3">Что такое бокс?</h2>
+
+                <!-- 4г. Оформление текста (жирный) -->
+                <p><strong>Бокс</strong> — это контактный вид спорта, единоборство, в котором спортсмены наносят друг другу удары кулаками в специальных перчатках.</p>
+
+                <!-- 4б. Цитата -->
+                <blockquote class="blockquote border-start border-danger border-3 ps-3 py-2 bg-light">
+                    <p><em>«Порхай как бабочка, жаль как пчела. Твои руки не могут ударить то, чего не видят твои глаза.»</em></p>
+                    <footer class="blockquote-footer">Мухаммед Али</footer>
+                </blockquote>
+
+                <!-- 4е. Заголовок третьего уровня -->
+                <h3>Экипировка боксера</h3>
+                <p>Для выхода на ринг спортсмену необходима надежная защита. К основной экипировке относятся:</p>
+                <!-- 4в. Маркированный список -->
+                <ul>
+                    <li>Боксерские перчатки (вес измеряется в унциях)</li>
+                    <li>Капа (для защиты зубов и челюсти)</li>
+                    <li>Бинты (для фиксации кистей рук)</li>
+                    <li>Боксерки (специальная обувь)</li>
+                </ul>
+
+                <h3>Весовые категории</h3>
+                <p>В профессиональном боксе существует множество дивизионов. Вот некоторые из них:</p>
+                <!-- 4в. Нумерованный список -->
+                <ol>
+                    <li>Легкий вес (до 61,2 кг)</li>
+                    <li>Полусредний вес (до 66,7 кг)</li>
+                    <li>Средний вес (до 72,6 кг)</li>
+                    <li>Тяжелый вес (свыше 90,7 кг)</li>
+                </ol>
+
+                <!-- 4д. Ссылки на источники и 4г. оформление (курсив) -->
+                <p>Более подробную информацию об истории и правилах можно найти в <em><a href="https://ru.wikipedia.org/wiki/Бокс" target="_blank">Википедии</a></em>.</p>
+            </article>
+
+            <!-- 1е. Элемент aside (Боковая панель, занимает 4 колонки из 12) -->
+            <aside class="col-md-4">
+                <div class="p-3 border rounded bg-light">
+                    <h2>Навигация</h2>
+                    <ul class="nav flex-column">
+                        <li><a href="index.html" class="nav-link border-bottom text-danger">Лаб. 1 (Текущая)</a></li>
+                        <li><a href="lab2.html" class="nav-link border-bottom text-dark">Лаб. 2</a></li>
+                        <li><a href="lab3.html" class="nav-link border-bottom text-dark">Лаб. 3</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- 1ж. Элемент footer (Подвал сайта) -->
+    <footer class="container-fluid bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">Copyright © 2026. Захаркин Владислав</p>
+    </footer>
+
+    <!-- Скрипт Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

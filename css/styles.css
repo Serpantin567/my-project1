@@ -1,0 +1,58 @@
+/* 2. Стили элемента body */
+body {
+    background-color: #f1f1f1 !important; 
+    font-family: "Times New Roman", Times, serif !important; 
+    width: 90% !important;
+    margin: 0 auto !important; 
+    padding: 20px !important;
+}
+
+/* 3. Выровнять текст заголовков */
+h1, h2 {
+    text-align: center !important;
+}
+
+/* 4. Стили элемента header */
+header {
+    background-color: #fff !important; 
+    padding: 20px !important;
+}
+
+/* 5. Стили элемента навигации nav */
+nav ul {
+    list-style-type: none !important;
+    overflow: hidden !important;
+    background-color: #333 !important; 
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+nav li {
+    float: left !important;
+}
+
+nav li a {
+    display: block !important;
+    color: #FFF !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    padding: 14px 16px !important;
+}
+
+nav li a:hover {
+    background-color: #111 !important;
+}
+
+/* 5. Стили элемента article */
+article {
+    background-color: #fff !important;
+    padding: 20px !important;
+}
+
+/* 6. Стили элемента footer */
+footer {
+    background-color: #ddd !important;
+    margin-top: 4px !important; 
+    padding: 10px !important;
+    clear: both !important;
+}

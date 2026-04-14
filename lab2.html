@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Бокс - Галерея и Статистика</title>
+    
+    <meta name="description" content="Фотографии боксерских арен и таблица чемпионов мира">
+    <meta name="keywords" content="бокс, ринг, таблица чемпионов, арена">
+    <meta name="author" content="Захаркин Владиислав Эдуардович, 2-41х">
+
+    <link rel="Shortcut Icon" href="favicon.ico" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- 4а. Добавляем стили для таблицы -->
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 5px;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="bg-danger text-white text-center py-4">
+        <h1>Мир Бокса</h1>
+    </header>
+
+    <!-- 2. Гиперссылки в верхнем меню -->
+    <nav class="navbar navbar-expand navbar-dark bg-dark mb-4">
+        <div class="container">
+            <ul class="navbar-nav">
+                <!-- Ссылка на главную -->
+                <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                <!-- Текущая страница -->
+                <li class="nav-item"><a class="nav-link active" href="lab2.html">Галерея и Статистика</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="row">
+
+            <!-- Контент занимает 8 колонок -->
+            <article class="col-md-8">
+                
+                <!-- 3. ДОБАВЛЕНИЕ ИЗОБРАЖЕНИЯ -->
+                <!-- 3а. Заголовок второго уровня -->
+                <h2 class="mb-3">Легендарная арена: Madison Square Garden</h2>
+
+                <!-- 3б и 3в. Добавление картинки с кучей атрибутов по заданию -->
+                <img src="img/arena.jpg" align="bottom" hspace="10" vspace="10" alt="Фотография арены Мэдисон Сквер Гарден" width="450">
+
+                <!-- Поясняющий текст и ссылка -->
+                <p>Мэдисон Сквер Гарден (Нью-Йорк) — культовое место для мирового бокса. Именно на этой арене 8 марта 1971 года состоялся исторический «Бой века» между непобежденными на тот момент Мухаммедом Али и Джо Фрейзером.</p>
+                <p>Источник изображения: <a href="https://ru.wikipedia.org/wiki/Мэдисон-сквер-гарден" target="_blank">Википедия</a></p>
+
+                <hr class="my-4">
+
+                <!-- 4. ДОБАВЛЕНИЕ ТАБЛИЦЫ -->
+                <!-- 4б. Заголовок -->
+                <h2 class="mb-3">Известные чемпионы мира</h2>
+
+                <!-- 4в. Разметка таблицы (3 столбца, 6 строк, объединение ячеек) -->
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Весовая категория</th>
+                            <th>Имя боксера</th>
+                            <th>Статус</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Тяжелый вес</td>
+                            <td>Мухаммед Али</td>
+                            <td>Легенда</td>
+                        </tr>
+                        <tr>
+                            <td>Тяжелый вес</td>
+                            <td>Майк Тайсон</td>
+                            <td>Легенда</td>
+                        </tr>
+                        <tr>
+                            <!-- ОБЪЕДИНЕНИЕ ЯЧЕЕК ПО ГОРИЗОНТАЛИ (colspan="3") -->
+                            <td colspan="3" style="text-align: center; background-color: #f0f0f0;"><b>Действующие чемпионы</b></td>
+                        </tr>
+                        <tr>
+                            <td>Тяжелый вес</td>
+                            <td>Александр Усик</td>
+                            <td>Активный</td>
+                        </tr>
+                        <tr>
+                            <td>Полутяжелый вес</td>
+                            <td>Артур Бетербиев</td>
+                            <td>Активный</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br>
+            </article>
+
+            <!-- Боковая панель -->
+            <aside class="col-md-4">
+                <div class="p-3 border rounded bg-light">
+                    <h2>Навигация</h2>
+                    <ul class="nav flex-column">
+                        <!-- 2. Навигация (Текущая - Лаб 2) -->
+                        <li><a href="index.html" class="nav-link border-bottom text-dark">Лаб. 1</a></li>
+                        <li><a href="lab2.html" class="nav-link border-bottom text-danger">Лаб. 2 (Текущая)</a></li>
+                        <li><a href="lab3.html" class="nav-link border-bottom text-dark">Лаб. 3</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="container-fluid bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">Copyright © 2026. Захаркин Владислав</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
